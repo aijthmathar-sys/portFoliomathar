@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mathar Chikkandar | Java Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Professional portfolio for a Full-Stack Java Software Developer building scalable web applications."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- TailwindCSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            boxShadow: {
+              soft: "0 10px 30px rgba(2,6,23,.12)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="antialiased">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 dark:focus:bg-gray-900"
+    >
+      Skip to content
+    </a>
+
+    <!-- Sticky Nav -->
+    <header class="site-header">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">Mathar Chikkandar</span>
+        </a>
+
+        <nav class="hidden items-center gap-6 md:flex" aria-label="Primary navigation">
+          <a
+            href="#home"
+            class="nav-link"
+            data-nav-link
+            data-section="home"
+          >Home</a>
+          <a
+            href="#about"
+            class="nav-link"
+            data-nav-link
+            data-section="about"
+          >About</a>
+          <a
+            href="#projects"
+            class="nav-link"
+            data-nav-link
+            data-section="projects"
+          >Projects</a>
+          <a
+            href="#skills"
+            class="nav-link"
+            data-nav-link
+            data-section="skills"
+          >Skills</a>
+          <a
+            href="#experience"
+            class="nav-link"
+            data-nav-link
+            data-section="experience"
+          >Experience</a>
+          <a
+            href="#certificates"
+            class="nav-link"
+            data-nav-link
+            data-section="certificates"
+          >Certificates</a>
+          <a
+            href="#contact"
+            class="nav-link"
+            data-nav-link
+            data-section="contact"
+          >Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="themeToggle"
+            type="button"
+            class="theme-toggle"
+            aria-label="Toggle dark/light mode"
+          >
+            <span id="themeIcon" aria-hidden="true">☾</span>
+          </button>
+
+          <a
+            href="#contact"
+            class="btn btn-primary hidden md:inline-flex"
+          >
+            Let&apos;s Talk
+          </a>
+
+          <!-- Mobile menu button -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="mobile-menu-btn md:hidden"
+            aria-label="Open menu"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+          >
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="mobile-menu md:hidden" hidden>
+        <div class="mx-auto max-w-6xl px-4 pb-4">
+          <nav class="grid gap-3" aria-label="Mobile navigation">
+            <a href="#home" class="nav-link-mobile" data-nav-link data-section="home">Home</a>
+            <a href="#about" class="nav-link-mobile" data-nav-link data-section="about">About</a>
+            <a href="#projects" class="nav-link-mobile" data-nav-link data-section="projects">Projects</a>
+            <a href="#skills" class="nav-link-mobile" data-nav-link data-section="skills">Skills</a>
+            <a href="#experience" class="nav-link-mobile" data-nav-link data-section="experience">Experience</a>
+            <a href="#certificates" class="nav-link-mobile" data-nav-link data-section="certificates">Certificates</a>
+            <a href="#contact" class="nav-link-mobile" data-nav-link data-section="contact">Contact</a>
+          </nav>
+
+          <div class="mt-4 flex items-center gap-2">
+            <a href="./assets/resume.pdf" class="btn btn-ghost w-full" target="_blank" rel="noreferrer">
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-6xl px-4">
+      <!-- Home -->
+      <section id="home" class="pt-10 md:pt-14" data-section-block>
+        <div class="grid gap-8 md:grid-cols-12 md:items-center">
+          <div class="md:col-span-7">
+            <div class="badge reveal reveal--up" data-reveal="up">
+              <span class="badge-dot" aria-hidden="true"></span>
+              Java Full Stack Developer
+            </div>
+
+            <h1 class="hero-title reveal reveal--up" data-reveal="up">
+              Building scalable products with <span class="text-accent">Java</span>, Spring Boot, and modern UI.
+            </h1>
+
+            <p class="hero-subtitle reveal reveal--up" data-reveal="up">
+              Motivated Java Full Stack Developer skilled in Java 21, Spring Boot, React.js, SQL, and MongoDB.
+              Passionate about building scalable web applications and delivering efficient solutions.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center reveal reveal--up" data-reveal="up">
+              <a href="#projects" class="btn btn-primary">
+                View Projects
+              </a>
+              <a href="./assets/resume.pdf" class="btn btn-ghost" target="_blank" rel="noreferrer">
+                Download Resume
+              </a>
+              <a href="#contact" class="btn btn-soft">
+                Contact
+              </a>
+            </div>
+
+            <div class="mt-8 grid gap-3 sm:grid-cols-3">
+              <div class="stat reveal reveal--left" data-reveal="left">
+                <div class="stat-value">3</div>
+                <div class="stat-label">Projects</div>
+              </div>
+              <div class="stat reveal reveal--up" data-reveal="up">
+                <div class="stat-value">Java 21</div>
+                <div class="stat-label">Spring Boot</div>
+              </div>
+              <div class="stat reveal reveal--right" data-reveal="right">
+                <div class="stat-value">React.js</div>
+                <div class="stat-label">Responsive UI</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-5">
+            <div class="hero-card reveal reveal--up" data-reveal="up">
+              <div class="hero-card-inner">
+                <div class="avatar">
+                  <img
+                    src="./assets/profile-pic.png"
+                    alt="Profile picture of Mathar Chikkandar"
+                    class="avatar-img"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="mt-4">
+                  <div class="kicker">What I focus on</div>
+                  <ul class="mt-3 space-y-2 text-sm text-muted">
+                    <li class="flex gap-2">
+                      <span class="check" aria-hidden="true">✓</span> Efficient REST APIs with secure flows
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="check" aria-hidden="true">✓</span> Responsive React.js interfaces
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="check" aria-hidden="true">✓</span> Data integration with MySQL & MongoDB
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-5 flex flex-wrap gap-2">
+                  <span class="chip">Java 21</span>
+                  <span class="chip">Spring Boot</span>
+                  <span class="chip">REST APIs</span>
+                  <span class="chip">React.js</span>
+                  <span class="chip">MySQL</span>
+                  <span class="chip">MongoDB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">About Me</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            Motivated Java Full Stack Developer skilled in Java 21, Spring Boot, React.js, SQL, and MongoDB.
+            Passionate about building scalable web applications and delivering efficient solutions.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-7">
+            <div class="card reveal reveal--left" data-reveal="left">
+              <h3 class="card-title">Java Full Stack Profile</h3>
+              <p class="card-text">
+                I develop full-stack applications with clean REST API design, database integration (MySQL + MongoDB),
+                and responsive front-end experiences using React.js. I focus on building reliable solutions that meet
+                real business needs.
+              </p>
+              <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                <div class="mini">
+                  <div class="mini-title">Backend</div>
+                  <div class="mini-text">Java 21 + Spring Boot + REST APIs</div>
+                </div>
+                <div class="mini">
+                  <div class="mini-title">Frontend</div>
+                  <div class="mini-text">React.js UI with responsive components</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-5">
+            <div class="card reveal reveal--up" data-reveal="up">
+              <h3 class="card-title">Highlights</h3>
+              <div class="mt-3 space-y-3">
+                <div class="highlight">
+                  <div class="highlight-title">Database integration</div>
+                  <div class="highlight-text">MySQL and MongoDB for efficient data management.</div>
+                </div>
+                <div class="highlight">
+                  <div class="highlight-title">Secure app flows</div>
+                  <div class="highlight-text">Authentication with JWT and secure REST communication.</div>
+                </div>
+                <div class="highlight">
+                  <div class="highlight-title">Efficient performance</div>
+                  <div class="highlight-text">Optimized backend processing with measurable improvements.</div>
+                </div>
+              </div>
+              <div class="mt-5">
+                <a href="#contact" class="btn btn-primary w-full justify-center">
+                  Work with me
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">Projects</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            Projects built during my Java Full Stack Developer course: Hotel Booking, Ecommerce, and JobConnect.
+          </p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Project Card 1 -->
+          <article class="project-card reveal reveal--up" data-reveal="up">
+            <div class="project-top">
+              <h3 class="project-title">Developed Hotel Booking Application</h3>
+              <span class="project-badge">Hotel Booking</span>
+            </div>
+            <p class="project-desc">
+              <span class="text-muted text-xs font-bold">2025-11-13 - 2026-02-12</span>
+              <br />
+              Improved booking efficiency by implementing authentication, room availability search, and payment
+              integration using Java 21 and Spring Boot. Built REST APIs with MySQL and designed a responsive
+              frontend using React.js.
+            </p>
+            <div class="project-tags">
+              <span class="chip">Java 21</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">React.js</span>
+            </div>
+            <a
+              href="https://lfdr.netlify.app/"
+              class="mt-4 block"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src="./assets/hotelbooking-live-demo.png"
+                alt="Hotel booking app live demo screenshot"
+                class="h-32 w-full rounded-xl border border-slate-200/60 bg-white/10 object-cover shadow-sm dark:border-slate-700/60"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-actions">
+              <a href="https://github.com/aijthmathar-sys/hotelbookingback" class="link-btn" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a
+                href="https://lfdr.netlify.app/"
+                class="link-btn link-btn-secondary"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card reveal reveal--left" data-reveal="left">
+            <div class="project-top">
+              <h3 class="project-title">Built Ecommerce Web Application</h3>
+              <span class="project-badge project-badge-alt">E-commerce</span>
+            </div>
+            <p class="project-desc">
+              <span class="text-muted text-xs font-bold">2025-12-11 - 2026-02-26</span>
+              <br />
+              Developed a full-stack e-commerce application using Spring Boot and React for product browsing and
+              cart management. Implemented JWT authentication and secure REST APIs for product and order operations.
+              Integrated Razorpay payment gateway for secure transactions. Improved API performance by 30% through
+              optimized backend processing.
+            </p>
+            <a
+              href="https://ecommercefront1.netlify.app/"
+              class="mt-4 block"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src="./assets/ecommerce-live-demo.png"
+                alt="Ecommerce app live demo screenshot"
+                class="h-32 w-full rounded-xl border border-slate-200/60 bg-white/10 object-cover shadow-sm dark:border-slate-700/60"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-tags">
+              <span class="chip">Java 21</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip">JWT</span>
+              <span class="chip">Razorpay</span>
+              <span class="chip">React.js</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/aijthmathar-sys/ecommerce" class="link-btn" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://ecommercefront1.netlify.app/" class="link-btn link-btn-secondary" target="_blank" rel="noreferrer">
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card reveal reveal--right" data-reveal="right">
+            <div class="project-top">
+              <h3 class="project-title">Created JobConnect Job Portal</h3>
+              <span class="project-badge project-badge-alt2">Job Portal</span>
+            </div>
+            <p class="project-desc">
+              <span class="text-muted text-xs font-bold">2026-01-03 - 2026-03-01</span>
+              <br />
+              Developed a Job Portal application using React and Spring Boot, connecting job seekers with recruiters.
+              Implemented secure authentication and job application modules, enabling users to search and apply for
+              100+ job listings. Designed REST APIs and responsive UI, improving application processing efficiency by
+              25%.
+            </p>
+            <div class="project-tags">
+              <span class="chip">React.js</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">Authentication</span>
+            </div>
+            <a
+              href="https://project1-frontend-git-main-mathar-chikkandars-projects.vercel.app/"
+              class="mt-4 block"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src="./assets/jobconnect-live-demo.png"
+                alt="JobConnect app live demo screenshot"
+                class="h-32 w-full rounded-xl border border-slate-200/60 bg-white/10 object-cover shadow-sm dark:border-slate-700/60"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-actions">
+              <a href="https://github.com/aijthmathar-sys/jobconnect" class="link-btn" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a
+                href="https://project1-frontend-git-main-mathar-chikkandars-projects.vercel.app/"
+                class="link-btn link-btn-secondary"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">Skills</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            A practical toolkit I use to build features end-to-end.
+          </p>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-12">
+          <div class="md:col-span-6">
+            <div class="card reveal reveal--left" data-reveal="left">
+              <h3 class="card-title">Backend (Java)</h3>
+              <div class="mt-3 space-y-4">
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>Java 21</span>
+                    <span>92%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 92%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>Spring Boot</span>
+                    <span>88%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 88%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>REST APIs</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>MySQL</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 80%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>MongoDB</span>
+                    <span>75%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 75%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-6">
+            <div class="card reveal reveal--right" data-reveal="right">
+              <h3 class="card-title">Frontend & UI</h3>
+              <div class="mt-3 space-y-4">
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>HTML5</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 90%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>CSS3</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>React.js</span>
+                    <span>82%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 82%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-12">
+            <div class="card reveal reveal--up" data-reveal="up">
+              <h3 class="card-title">Tools & Practices</h3>
+              <div class="mt-3 space-y-4">
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>Git</span>
+                    <span>78%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 78%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>Postman</span>
+                    <span>75%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 75%"></div>
+                  </div>
+                </div>
+                <div class="skill-row">
+                  <div class="skill-top">
+                    <span>Team Collaboration</span>
+                    <span>88%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-fill" style="width: 88%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Education -->
+      <section id="experience" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">Experience & Education</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            Course-based experience and education focused on Java 21, Spring Boot, React.js, and database-backed REST APIs.
+          </p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="card reveal reveal--left" data-reveal="left">
+            <h3 class="card-title">Experience</h3>
+            <div class="timeline mt-4">
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-body">
+                  <div class="timeline-title">JAVA FULL STACK DEVELOPER COURSE</div>
+                  <div class="timeline-meta">Nov 2025 - Mar 2026</div>
+                  <p class="timeline-text">
+                    Developed full-stack web applications, including e-commerce, Hotel Booking, and Job Connect, using
+                    Java 21 and Spring Boot. Built REST APIs and integrated MySQL and MongoDB databases for efficient
+                    data management. Designed responsive user interfaces using React.js. Used Git for version control and
+                    collaborative development.
+                  </p>
+                  <div class="mt-2 flex flex-wrap gap-2">
+                    <span class="chip">Java 21</span>
+                    <span class="chip">Spring Boot</span>
+                    <span class="chip">REST APIs</span>
+                    <span class="chip">MySQL</span>
+                    <span class="chip">MongoDB</span>
+                    <span class="chip">React.js</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal reveal--right" data-reveal="right">
+            <h3 class="card-title">Education</h3>
+            <div class="timeline mt-4">
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-body">
+                  <div class="timeline-title">ELECTRONICS AND INSTRUMENTATION</div>
+                  <div class="timeline-meta">Kongu Engineering College | 2017 | Erode</div>
+                  <p class="timeline-text">
+                    Electronics and Instrumentation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates -->
+      <section id="certificates" class="section">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">Certificates</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            Download proof of the Java Full-Stack Developer course certificate.
+          </p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="card reveal reveal--up" data-reveal="up">
+            <div class="card-title">Java Full-Stack Developer course (Nov 2025 - Feb 2026)</div>
+            <div class="card-text">
+              Issued by: ZenClass
+            </div>
+            <div class="p-4">
+              <a
+                href="./assets/certificates/certificate-1.pdf"
+                class="btn btn-primary w-full"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Download Certificate
+              </a>
+              <div class="mt-3 text-xs text-muted">
+                Replace `assets/certificates/certificate-1.pdf` with your real certificate PDF.
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section pb-16">
+        <div class="section-head">
+          <h2 class="section-title reveal reveal--up" data-reveal="up">Contact</h2>
+          <p class="section-subtitle reveal reveal--up" data-reveal="up">
+            Want to build something solid together? Send a message and I&apos;ll get back to you.
+          </p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <div class="card reveal reveal--left" data-reveal="left">
+              <h3 class="card-title">Direct</h3>
+              <div class="mt-4 space-y-3 text-sm">
+                <div class="contact-row">
+                  <div class="contact-label">Email</div>
+                  <a href="mailto:aijthmathar@gmail.com" class="contact-value">aijthmathar@gmail.com</a>
+                </div>
+                <div class="contact-row">
+                  <div class="contact-label">Phone</div>
+                  <a href="tel:916379295804" class="contact-value">916379295804</a>
+                </div>
+                <div class="contact-row">
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Chennai</div>
+                </div>
+                <div class="contact-row">
+                  <div class="contact-label">LinkedIn</div>
+                  <a
+                    href="https://linkedin.com/in/mathar-chikkandar-2184093ab/"
+                    class="contact-value"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    linkedin.com/in/mathar-chikkandar-2184093ab/
+                  </a>
+                </div>
+                <div class="contact-row">
+                  <div class="contact-label">GitHub</div>
+                  <a href="https://github.com/aijthmathar-sys" class="contact-value" target="_blank" rel="noreferrer">
+                    github.com/aijthmathar-sys
+                  </a>
+                </div>
+                <div class="contact-row">
+                  <div class="contact-label">Portfolio</div>
+                  <a
+                    href="https://portfolioresume52.netlify.app/"
+                    class="contact-value"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    portfolioresume52.netlify.app/
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-6">
+                <a href="./assets/resume.pdf" class="btn btn-ghost w-full" target="_blank" rel="noreferrer">
+                  Download Resume
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="card reveal reveal--right" data-reveal="right">
+              <h3 class="card-title">Send a message</h3>
+              <form id="contactForm" class="mt-4 space-y-4">
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="name" class="form-label">Name</label>
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      class="form-input"
+                      placeholder="Your name"
+                      required
+                      autocomplete="name"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      class="form-input"
+                      placeholder="you@company.com"
+                      required
+                      autocomplete="email"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Tell me what you&apos;re building..."
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <button type="submit" class="btn btn-primary sm:w-auto w-full">
+                    Send Message
+                  </button>
+                  <div id="contactHint" class="text-xs text-muted sm:text-right">
+                    This form opens your email client (no backend required).
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 md:flex-row md:items-center md:justify-between">
+        <div class="text-sm text-muted">
+          © <span id="year"></span> Mathar Chikkandar. Built with Java & Tailwind.
+        </div>
+        <div class="flex gap-3 text-sm">
+          <a href="#home" class="footer-link">Back to top</a>
+          <a href="#projects" class="footer-link">Projects</a>
+          <a href="#certificates" class="footer-link">Certificates</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

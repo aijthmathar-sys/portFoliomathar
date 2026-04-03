@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="520" height="520" rx="48" fill="url(#g2)"/>
+  <circle cx="260" cy="240" r="150" fill="url(#g1)" filter="url(#soft)" opacity="0.95"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="10" stroke-linecap="round">
+    <path d="M140 420c40-70 100-110 180-110s140 40 180 110" />
+  </g>
+
+  <g font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">
+    <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle" opacity="0.96">Your Photo</text>
+  </g>
+
+  <g opacity="0.28" fill="#ffffff">
+    <circle cx="90" cy="120" r="18"/>
+    <circle cx="430" cy="120" r="12"/>
+    <circle cx="440" cy="420" r="16"/>
+  </g>
+</svg>
+
